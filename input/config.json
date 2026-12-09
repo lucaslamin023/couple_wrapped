@@ -1,0 +1,14 @@
+{
+  "mode": "casal",
+  "title": "",
+  "subtitle": "",
+  "yearLabel": "",
+  "participants": {},
+  "dateRange": {
+    "start": null,
+    "end": null
+  },
+  "extraNicknames": [],
+  "ignoreWords": [],
+  "sanitizeNumbers": true
+}

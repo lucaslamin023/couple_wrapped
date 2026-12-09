@@ -1,0 +1,23 @@
+{
+  "mode": "casal",
+  "title": "Sr. Smith & Sra. Smith",
+  "subtitle": "Nosso Wrapped 2026",
+  "yearLabel": "2026",
+  "participants": {
+    "Nome exato no WhatsApp 1": "Apelido de exibição 1",
+    "Nome exato no WhatsApp 2": "Apelido de exibição 2"
+  },
+  "dateRange": {
+    "start": null,
+    "end": null
+  },
+  "extraNicknames": [
+    "xuxu",
+    "princesa"
+  ],
+  "ignoreWords": [
+    "palavra_para_ocultar"
+  ],
+  "tracksOrder": [],
+  "sanitizeNumbers": true
+}

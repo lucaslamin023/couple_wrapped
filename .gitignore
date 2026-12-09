@@ -1,0 +1,11 @@
+node_modules/
+dist/
+preview-data.json
+input/chat/*.txt
+input/images/*
+!input/images/.gitkeep
+input/audio/*
+!input/audio/.gitkeep
+!input/chat/.gitkeep
+.DS_Store
+Thumbs.db

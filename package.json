@@ -1,0 +1,12 @@
+{
+  "name": "chat-wrapped",
+  "version": "1.0.0",
+  "description": "Gerador de Wrapped personalizado (casal ou amigos) a partir do histórico do WhatsApp, fotos e músicas.",
+  "type": "module",
+  "scripts": {
+    "analyze": "node src/cli.js analyze",
+    "build": "node src/cli.js build",
+    "build:fresh": "node src/cli.js build --fresh",
+    "preview": "node src/cli.js preview"
+  }
+}
